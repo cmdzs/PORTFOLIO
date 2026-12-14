@@ -7,11 +7,12 @@
 }
 
 body {
-  background: radial-gradient(circle at 50% 0%, #22352a 0%, #121714 55%, #0b0e0c 100%);
+  background: radial-gradient(circle at 50% 15%, #325c44 0%, #16221b 50%, #0b0e0c 100%);
   background-attachment: fixed;
   color: #e6ece8;
   line-height: 1.6;
 }
+
 
 header {
   background-color: rgba(24, 32, 27, 0.85);
