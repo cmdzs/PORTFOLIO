@@ -7,17 +7,19 @@
 }
 
 body {
-  background-color: #121714;
+  background: radial-gradient(circle at 50% 0%, #22352a 0%, #121714 55%, #0b0e0c 100%);
+  background-attachment: fixed;
   color: #e6ece8;
   line-height: 1.6;
 }
 
 header {
-  background-color: #18201b;
+  background-color: rgba(24, 32, 27, 0.85);
+  backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
   z-index: 1000;
-  border-bottom: 1px solid #26332b;
+  border-bottom: 1px solid rgba(184, 216, 190, 0.15);
 }
 
 nav {
@@ -36,6 +38,7 @@ nav {
   color: #b8d8be;
   text-decoration: none;
   letter-spacing: 1.5px;
+  text-shadow: 0 0 12px rgba(184, 216, 190, 0.25);
 }
 
 .nav-links {
@@ -92,21 +95,26 @@ nav {
   text-decoration: none;
   font-weight: 700;
   border-radius: 8px;
-  transition: background-color 0.2s ease;
+  box-shadow: 0 0 18px rgba(184, 216, 190, 0.25);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 #home a:hover {
   background-color: #96b89d;
+  box-shadow: 0 0 24px rgba(184, 216, 190, 0.4);
+  transform: translateY(-2px);
 }
 
 #about {
-  background-color: #18201b;
+  background-color: rgba(24, 32, 27, 0.75);
   padding: 5rem 8%;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 3.5rem;
   flex-wrap: wrap;
+  border-top: 1px solid rgba(184, 216, 190, 0.08);
+  border-bottom: 1px solid rgba(184, 216, 190, 0.08);
 }
 
 .profile-image img {
@@ -117,6 +125,7 @@ nav {
   object-fit: cover;
   border: 3px solid #96b89d;
   background-color: #26332b;
+  box-shadow: 0 0 25px rgba(150, 184, 157, 0.2);
 }
 
 .about-description {
@@ -150,17 +159,20 @@ nav {
 .content-item {
   display: block;
   text-decoration: none;
-  background-color: #18201b;
-  border: 1px solid #26332b;
+  background-color: rgba(24, 32, 27, 0.85);
+  border: 1px solid #2b3d32;
   border-radius: 12px;
   padding: 1.8rem;
   margin-bottom: 1.5rem;
   text-align: left;
-  transition: border-color 0.2s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .content-item:hover {
-  border-color: #7a9980;
+  border-color: #b8d8be;
+  box-shadow: 0 0 20px rgba(184, 216, 190, 0.18);
+  transform: translateY(-3px);
 }
 
 .content-item h3 {
@@ -174,7 +186,7 @@ nav {
 }
 
 footer#contact {
-  background-color: #0e1210;
+  background-color: rgba(14, 18, 16, 0.9);
   padding: 3rem 8%;
   text-align: center;
   border-top: 1px solid #26332b;
@@ -195,12 +207,13 @@ footer#contact a {
   padding: 0.6rem;
   border: 1px solid #26332b;
   border-radius: 50%;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 footer#contact a:hover {
   background-color: #26332b;
   color: #e6ece8;
+  box-shadow: 0 0 12px rgba(184, 216, 190, 0.25);
 }
 
 .back-btn {
@@ -221,7 +234,7 @@ footer#contact a:hover {
 }
 
 .role-list li {
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.6rem;
 }
 
 .heroes-grid {
@@ -233,10 +246,16 @@ footer#contact a:hover {
 
 .hero-card {
   background-color: #121714;
-  border: 1px solid #26332b;
+  border: 1px solid #2b3d32;
   border-radius: 10px;
   padding: 0.8rem;
   text-align: center;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-card:hover {
+  border-color: #b8d8be;
+  box-shadow: 0 0 15px rgba(184, 216, 190, 0.2);
 }
 
 .hero-card img {
@@ -264,10 +283,16 @@ footer#contact a:hover {
 
 .stat-card {
   background-color: #121714;
-  border: 1px solid #26332b;
+  border: 1px solid #2b3d32;
   border-radius: 10px;
   padding: 0.8rem;
   text-align: center;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  border-color: #b8d8be;
+  box-shadow: 0 0 15px rgba(184, 216, 190, 0.2);
 }
 
 .stat-card img {
